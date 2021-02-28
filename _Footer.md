@@ -1,3 +1,1 @@
-# add imag
-#redirected -galeria
-#mobile
+# add image
